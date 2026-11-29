@@ -1,6 +1,6 @@
 {
   "source": "https://trendshift.io/developers/9425",
-  "updatedAt": "2026-11-28T14:53:08.308Z",
+  "updatedAt": "2026-11-29T14:51:58.152Z",
   "allLanguage": [
     {
       "date": "2025-05-29",
@@ -727,6 +727,10 @@
     {
       "date": "2026-11-28",
       "rank": 1
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 11
     }
   ]
 }
