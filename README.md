@@ -130,8 +130,28 @@ I'm the creator of **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** â
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/MervinPraison/PraisonAI/tree/main/products/openship"><img src="https://img.shields.io/badge/PraisonAI_Ship-GitHub-6C63FF?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="PraisonAI Ship"/></a><br/>
+      <sub><b>Review pull requests locally or in GitHub Actions</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://diagram.praison.ai"><img src="https://img.shields.io/badge/PraisonAI_Diagram-diagram.praison.ai-0F766E?style=for-the-badge&amp;logo=mermaid&amp;logoColor=white" alt="PraisonAI Diagram"/></a><br/>
+      <sub><b>Turn Mermaid diagrams into interactive, offline walkthroughs</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://film.praison.ai"><img src="https://img.shields.io/badge/PraisonAI_Film-film.praison.ai-9F1239?style=for-the-badge&amp;logo=ffmpeg&amp;logoColor=white" alt="PraisonAI Film"/></a><br/>
+      <sub><b>Create and revise editable animated films locally</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://clips.praison.ai"><img src="https://img.shields.io/badge/PraisonAI_Clips-clips.praison.ai-1D4ED8?style=for-the-badge&amp;logo=ffmpeg&amp;logoColor=white" alt="PraisonAI Clips"/></a><br/>
+      <sub><b>Create reviewed vertical clips from long videos</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://ui.praison.ai"><img src="https://img.shields.io/badge/PraisonAI_UI-ui.praison.ai-FF6B6B?style=for-the-badge&logo=nextdotjs&logoColor=white"/></a><br/>
-      <sub><b>YAML-driven website generator</b></sub>
+      <sub><b>Build AI chat apps, dashboards, and documentation sites</b></sub>
     </td>
     <td align="center" width="50%">
       <a href="https://ppt.praison.ai"><img src="https://img.shields.io/badge/PraisonAI_PPT-ppt.praison.ai-FF9F43?style=for-the-badge&logo=slides&logoColor=white"/></a><br/>
