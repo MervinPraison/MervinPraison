@@ -234,6 +234,8 @@ I'm the creator of **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** â
       <sub><b>Google Plus profile integration</b></sub>
     </td>
     <td align="center" width="50%">
+      <a href="https://cedarsprout.co.uk/"><img src="https://img.shields.io/badge/Cedar_Sprout-cedarsprout.co.uk-16A34A?style=for-the-badge" alt="Cedar Sprout"/></a><br/>
+      <sub><b>UK primary learning platform &amp; interactive STEM labs</b></sub>
     </td>
   </tr>
 </table>
