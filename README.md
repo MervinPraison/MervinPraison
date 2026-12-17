@@ -194,48 +194,48 @@ I'm the creator of **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** â
       <sub><b>n8n community node for AI agent workflows</b></sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://seo.praison.ai"><img src="https://img.shields.io/badge/SEO_Plugin-seo.praison.ai-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
-      <sub><b>WordPress SEO optimization plugin</b></sub>
+      <a href="https://cedarsprout.co.uk/"><img src="https://img.shields.io/badge/Cedar_Sprout-cedarsprout.co.uk-16A34A?style=for-the-badge" alt="Cedar Sprout"/></a><br/>
+      <sub><b>UK primary learning platform &amp; interactive STEM labs</b></sub>
     </td>
   </tr>
   <tr>
+    <td align="center" width="50%">
+      <a href="https://seo.praison.ai"><img src="https://img.shields.io/badge/SEO_Plugin-seo.praison.ai-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
+      <sub><b>WordPress SEO optimization plugin</b></sub>
+    </td>
     <td align="center" width="50%">
       <a href="https://wpgit.praison.ai"><img src="https://img.shields.io/badge/WP_Git_Posts-wpgit.praison.ai-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Sync WordPress posts with Git repositories</b></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://wp.praison.ai"><img src="https://img.shields.io/badge/WP_Plugin-wp.praison.ai-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>PraisonAI WordPress Plugin documentation</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://mervinpraison.github.io/categories-page"><img src="https://img.shields.io/badge/Categories_Page-GitHub-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Display categories with sortable table</b></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://mervinpraison.github.io/featured-image"><img src="https://img.shields.io/badge/Featured_Image-GitHub-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Display featured images via shortcode</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://mervinpraison.github.io/wordpress-clock"><img src="https://img.shields.io/badge/Live_Clock-GitHub-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Analog/digital clock widget</b></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <a href="https://mervinpraison.github.io/meta"><img src="https://img.shields.io/badge/Meta_Content-GitHub-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Add custom content per post/page</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://mervinpraison.github.io/google-plus-author"><img src="https://img.shields.io/badge/Google_Authorship-GitHub-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Google Plus profile integration</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://cedarsprout.co.uk/"><img src="https://img.shields.io/badge/Cedar_Sprout-cedarsprout.co.uk-16A34A?style=for-the-badge" alt="Cedar Sprout"/></a><br/>
-      <sub><b>UK primary learning platform &amp; interactive STEM labs</b></sub>
     </td>
   </tr>
 </table>
