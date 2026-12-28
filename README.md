@@ -199,12 +199,6 @@ I'm the creator of **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** â
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
-      <a href="https://marketplace.moodle.com/plugins/mod_praisonslotpoll"><img src="https://img.shields.io/badge/PraisonAI_Slot_Poll-Moodle_Marketplace-F98012?style=for-the-badge&amp;logo=moodle&amp;logoColor=white" alt="PraisonAI Slot Poll"/></a><br/>
-      <sub><b>Timezone-aware group scheduling &amp; time-slot poll plugin for Moodle 4.5â€“5.3</b></sub>
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <a href="https://seo.praison.ai"><img src="https://img.shields.io/badge/SEO_Plugin-seo.praison.ai-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>WordPress SEO optimization plugin</b></sub>
@@ -242,6 +236,14 @@ I'm the creator of **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** â
     <td align="center" width="50%">
       <a href="https://mervinpraison.github.io/google-plus-author"><img src="https://img.shields.io/badge/Google_Authorship-GitHub-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a><br/>
       <sub><b>Google Plus profile integration</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://marketplace.moodle.com/plugins/mod_praisonslotpoll"><img src="https://img.shields.io/badge/PraisonAI_Slot_Poll-Moodle_Marketplace-F98012?style=for-the-badge&amp;logo=moodle&amp;logoColor=white" alt="PraisonAI Slot Poll"/></a><br/>
+      <sub><b>Timezone-aware group scheduling &amp; slot poll for Moodle</b></sub>
+    </td>
+    <td align="center" width="50%">
     </td>
   </tr>
 </table>
